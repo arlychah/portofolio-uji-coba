@@ -1,0 +1,60 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+/* COLOR SYSTEM */
+:root {
+  --dark: #0f2f2f;
+  --dark-soft: #1f4f4f;
+  --accent: #f4b860;
+  --bg: #f7f9fb;
+  --white: #ffffff;
+  --text: #333;
+  --nav-bg: rgba(15, 47, 47, 0.95);
+  --card-bg: #ffffff;
+  --shadow: rgba(0,0,0,0.1);
+}
+
+/* FULL SCREEN SNAP SETUP */
+html {
+  scroll-behavior: smooth;
+  scroll-snap-type: y mandatory;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+/* SECTION BASE */
+.section, #header {
+  height: 100vh;
+  width: 100%;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* RESPONSIVE BASE */
+@media (max-width: 768px) {
+  .section, #header {
+    height: auto;
+    min-height: 100vh;
+    padding: 100px 20px 60px;
+    scroll-snap-align: none;
+  }
+
+  html {
+    scroll-snap-type: none;
+  }
+}

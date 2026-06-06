@@ -1,0 +1,10 @@
+/* MAIN STYLESHEET - MENGGABUNGKAN SEMUA MODUL */
+
+@import url('global.css');
+@import url('navbar.css');
+@import url('home.css');
+@import url('about.css');
+@import url('skills.css');
+@import url('portfolio.css');
+@import url('contact.css');
+@import url('footer.css');
